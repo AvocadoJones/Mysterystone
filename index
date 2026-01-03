@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>What Rock Is This? (Most Likely: Basalt)</title>
+  <meta name="description" content="A simple guide to the likely rock type (basalt) and how to confirm at home." />
+  <style>
+    :root { --pad: 16px; --radius: 14px; --max: 980px; }
+    body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; line-height: 1.45; }
+    header { padding: 28px var(--pad); background: #0f172a; color: #fff; }
+    header h1 { margin: 0 0 6px; font-size: 1.6rem; }
+    header p { margin: 0; opacity: .9; }
+    main { max-width: var(--max); margin: 0 auto; padding: 22px var(--pad) 40px; }
+    .grid { display: grid; gap: 14px; grid-template-columns: 1fr; }
+    @media (min-width: 860px){ .grid { grid-template-columns: 1.2fr .8fr; } }
+    .card { border: 1px solid #e5e7eb; border-radius: var(--radius); padding: 16px; background: #fff; }
+    .muted { color: #475569; }
+    .tag { display: inline-block; padding: 4px 10px; border-radius: 999px; background:#e2e8f0; font-size:.85rem; margin-right: 6px; }
+    .ok { background:#dcfce7; }
+    .warn { background:#fee2e2; }
+    .btn { display: inline-block; border: 0; padding: 10px 12px; border-radius: 10px; cursor:pointer; background:#0f172a; color:#fff; }
+    .btn.secondary { background:#334155; }
+    .btn:active { transform: translateY(1px); }
+    .row { display:flex; gap:10px; flex-wrap:wrap; align-items:center; }
+    label { display:block; font-weight:600; margin: 10px 0 6px; }
+    select, input[type="text"] { width:100%; padding:10px 12px; border:1px solid #cbd5e1; border-radius: 10px; }
+    details { border:1px dashed #cbd5e1; border-radius: 12px; padding: 10px 12px; background:#f8fafc; }
+    details summary { cursor:pointer; font-weight:700; }
+    .score { font-size: 2rem; font-weight: 800; }
+    .small { font-size:.9rem; }
+    footer { max-width: var(--max); margin: 0 auto; padding: 0 var(--pad) 30px; color:#64748b; }
+    .callout { border-left: 4px solid #0f172a; padding: 10px 12px; background:#f1f5f9; border-radius: 12px; }
+    ul { margin: 10px 0 0 18px; }
+    code { background:#f1f5f9; padding: 2px 6px; border-radius: 6px; }
+  </style>
+</head>
+
+<body>
+<header>
+  <h1>Likely Rock Type: Basalt (Water-Worn Pebble)</h1>
+  <p class="muted" style="color:#cbd5e1">A quick guide + simple at-home checks to confirm (and rule out look-alikes).</p>
+</header>
+
+<main class="grid">
+
+  <section class="card">
+    <div class="row" style="justify-content:space-between;">
+      <div>
+        <span class="tag ok">Most likely</span>
+        <span class="tag">Basalt</span>
+        <span class="tag">Fine-grained</span>
+        <span class="tag">Rounded / tumbled</span>
+      </div>
+    </div>
+
+    <h2 style="margin:14px 0 6px;">Why basalt is the top candidate</h2>
+    <p class="muted">
+      Based on the photo: dark gray/black color, matte surface, very fine grain, and a smooth rounded shape consistent with
+      water tumbling (river/beach). Light patches can be weathering or small mineral veins/infill.
+    </p>
+
+    <div class="callout">
+      <strong>Basalt in one sentence:</strong> a common volcanic rock made from cooled lava, typically dark and fine-grained.
+    </div>
+
+    <h2 style="margin:18px 0 6px;">Common look-alikes</h2>
+    <ul>
+      <li><strong>Chert / flint</strong>: often waxier/glossier, breaks with sharp conchoidal (shell-like) fractures.</li>
+      <li><strong>Slate</strong>: tends to split along flat layers (cleavage) more than it rounds smoothly.</li>
+      <li><strong>Hematite-rich stone</strong>: can look dark but often leaves a reddish-brown streak on ceramic.</li>
+    </ul>
+
+    <details style="margin-top:14px;">
+      <summary>What would make basalt less likely?</summary>
+      <ul class="small">
+        <li>If it scratches glass easily and feels “glassy” with sharp fractures → more like chert/flint.</li>
+        <li>If it splits into thin plates or shows obvious layering → more like slate.</li>
+        <li>If it leaves a strong rusty/red streak on unglazed tile → consider hematite.</li>
+      </ul>
+    </details>
+  </section>
+
+  <aside class="card">
+    <h2 style="margin:0 0 8px;">Quick Self-Check (2 minutes)</h2>
+    <p class="muted small">Answer a few questions and get a rough likelihood score for basalt.</p>
+
+    <label for="shine">Surface sheen</label>
+    <select id="shine">
+      <option value="matte" selected>Mostly matte / dull</option>
+      <option value="mixed">Mixed (some shine)</option>
+      <option value="waxy">Waxy / glossy</option>
+    </select>
+
+    <label for="fracture">Broken edge (if any)</label>
+    <select id="fracture">
+      <option value="unknown" selected>I don’t know / not broken</option>
+      <option value="granular">Grainy / irregular break</option>
+      <option value="conchoidal">Sharp, shell-like (conchoidal)</option>
+      <option value="layered">Splits in layers/plates</option>
+    </select>
+
+    <label for="streak">Streak on unglazed ceramic</label>
+    <select id="streak">
+      <option value="unknown" selected>Not tested</option>
+      <option value="none">No obvious streak / light gray</option>
+      <option value="red">Reddish-brown streak</option>
+    </select>
+
+    <label for="magnet">Magnet test</label>
+    <select id="magnet">
+      <option value="unknown" selected>Not tested</option>
+      <option value="no">Not magnetic</option>
+      <option value="weak">Slightly magnetic</option>
+      <option value="yes">Strongly magnetic</option>
+    </select>
+
+    <label for="found">Where was it found? (optional)</label>
+    <input id="found" type="text" placeholder="e.g., river in Virginia, beach, gravel driveway…" />
+
+    <div class="row" style="margin-top:14px;">
+      <button class="btn" id="calc">Calculate</button>
+      <button class="btn secondary" id="reset">Reset</button>
+    </div>
+
+    <hr style="border:none;border-top:1px solid #e5e7eb;margin:16px 0;" />
+
+    <div id="result" aria-live="polite">
+      <div class="muted small">Basalt likelihood</div>
+      <div class="score" id="score">—</div>
+      <div class="small" id="verdict"></div>
+      <div class="small muted" id="notes" style="margin-top:8px;"></div>
+    </div>
+  </aside>
+
+  <section class="card" style="grid-column:1/-1;">
+    <h2 style="margin:0 0 8px;">At-home tests (safe + simple)</h2>
+    <div class="grid" style="grid-template-columns: 1fr; gap:14px;">
+      <div class="card" style="background:#f8fafc;">
+        <strong>1) Streak test (best discriminator)</strong>
+        <p class="muted small">
+          Rub the rock on the back of an unglazed ceramic tile (or the unglazed ring under a mug).
+          <br/>• <strong>Basalt:</strong> usually no strong colored streak (maybe light gray)
+          <br/>• <strong>Hematite:</strong> often <strong>reddish-brown</strong>
+        </p>
+      </div>
+
+      <div class="card" style="background:#f8fafc;">
+        <strong>2) Hardness (glass test)</strong>
+        <p class="muted small">
+          Try to scratch a glass bottle (gently). If it scratches glass easily, it may be harder materials like chert.
+          Basalt can sometimes scratch glass, but chert is more consistently “glass-scratching” and often looks waxier.
+        </p>
+      </div>
+
+      <div class="card" style="background:#f8fafc;">
+        <strong>3) Magnification</strong>
+        <p class="muted small">
+          Use a phone macro lens or magnifier. Basalt often shows tiny mineral grains; chert looks very uniform and “smooth.”
+        </p>
+      </div>
+    </div>
+
+    <p class="muted small" style="margin-top:10px;">
+      If you want a near-certain ID: a local rock shop/geology department can do a quick check, or you can send me:
+      <code>where found</code>, <code>streak result</code>, and <code>magnet result</code>.
+    </p>
+  </section>
+
+</main>
+
+<footer>
+  <p class="small">
+    Note: This site provides a photo-based best guess and home tests, not a lab identification.
+    If it’s sentimental jewelry, avoid harsh abrasives; do tests gently and on a hidden spot.
+  </p>
+</footer>
+
+<script>
+  const $ = (id) => document.getElementById(id);
+
+  function calcScore() {
+    // Start with a basalt-friendly prior based on the photo description
+    let score = 60;
+    const notes = [];
+
+    const shine = $("shine").value;
+    if (shine === "matte") { score += 15; notes.push("Matte surface supports basalt."); }
+    if (shine === "mixed") { score += 5; notes.push("Mixed sheen is still compatible with basalt."); }
+    if (shine === "waxy") { score -= 20; notes.push("Waxy/glossy surface leans toward chert/flint."); }
+
+    const fracture = $("fracture").value;
+    if (fracture === "granular") { score += 10; notes.push("Irregular/grainy break supports basalt."); }
+    if (fracture === "conchoidal") { score -= 25; notes.push("Conchoidal fracture strongly suggests chert/flint."); }
+    if (fracture === "layered") { score -= 20; notes.push("Layer splitting suggests slate/shale-like rock."); }
+
+    const streak = $("streak").value;
+    if (streak === "none") { score += 10; notes.push("No strong colored streak fits basalt."); }
+    if (streak === "red") { score -= 35; notes.push("Reddish-brown streak points to hematite."); }
+
+    const magnet = $("magnet").value;
+    if (magnet === "weak") { score += 6; notes.push("Slight magnetism can occur in some basalts."); }
+    if (magnet === "yes") { score += 10; notes.push("Stronger magnetism can still be compatible with iron-bearing basalt."); }
+    if (magnet === "no") { score += 0; }
+
+    // Clamp
+    score = Math.max(0, Math.min(100, score));
+
+    // Verdict text
+    let verdict = "";
+    if (score >= 80) verdict = "High likelihood of basalt.";
+    else if (score >= 60) verdict = "Moderate likelihood of basalt (still top candidate).";
+    else if (score >= 40) verdict = "Uncertain—could be basalt or a look-alike (run the streak test).";
+    else verdict = "Basalt less likely—consider chert/flint, slate, or hematite-rich rock.";
+
+    // Optional context
+    const found = $("found").value.trim();
+    const extra = found ? `Found location/context noted: “${found}”.` : "Tip: add where it was found to refine the guess.";
+
+    $("score").textContent = score + "%";
+    $("verdict").textContent = verdict;
+    $("notes").textContent = notes.length ? (notes.join(" ") + " " + extra) : extra;
+  }
+
+  function resetAll() {
+    $("shine").value = "matte";
+    $("fracture").value = "unknown";
+    $("streak").value = "unknown";
+    $("magnet").value = "unknown";
+    $("found").value = "";
+    $("score").textContent = "—";
+    $("verdict").textContent = "";
+    $("notes").textContent = "";
+  }
+
+  $("calc").addEventListener("click", calcScore);
+  $("reset").addEventListener("click", resetAll);
+</script>
+</body>
+</html>
